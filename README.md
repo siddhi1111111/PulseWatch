@@ -96,6 +96,20 @@ The following workflows were manually checked during development:
 - Creating incidents when monitoring checks fail.
 - Resolving incidents after API recovery.
 - Viewing dashboard analytics and monitoring history.
+## Application Screenshots
+
+### Dashboard
+![Dashboard](Screenshots/Dashboard.jpeg)
+
+### API Monitors
+![API Monitors](Screenshots/API%20Monitors.jpeg)
+
+### Incidents
+![Incidents](Screenshots/Incidents.jpeg)
+
+### Analytics
+![Analytics](Screenshots/Analyatics%201.jpeg)
+![Analytics Details](Screenshots/Analyatics%202.jpeg)
 
 ## Known Limitations
 - Uptime is calculated using successful checks divided by total checks.
