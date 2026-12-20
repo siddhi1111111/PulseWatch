@@ -1,26 +1,34 @@
 # PulseWatch – Smart API Monitoring & Incident Detection Platform
 
-## Project Description
+## 1. Project Description
+
 PulseWatch is a MERN stack-based API monitoring platform that helps users monitor website and API availability, track response times, detect failures, and manage incidents.
 
-## Features
+It provides a dashboard to view API health status, monitoring history, uptime statistics, and performance analytics.
+
+## 2. Features
+
 - Add and delete API monitors.
 - Automatically check API health at regular intervals.
 - Track API status (UP/DOWN).
 - Measure API response time.
 - Automatically create incidents when an API fails.
-- Resolve incidents when the API recovers.
+- Resolve incidents when an API recovers.
 - Track uptime statistics.
 - View monitoring history and analytics.
 - Dashboard with charts and monitoring information.
 
-## Technologies Used
-**Frontend:** React.js, Vite, Recharts, CSS  
-**Backend:** Node.js, Express.js  
-**Database:** MongoDB Atlas, Mongoose  
-**Other Tools:** Axios, node-cron, Git, GitHub, Code0
+## 3. Technologies Used
 
-## Project Architecture
+**Frontend:** React.js, Vite, Recharts, CSS
+
+**Backend:** Node.js, Express.js
+
+**Database:** MongoDB Atlas, Mongoose
+
+**Other Tools:** Axios, node-cron, Git, GitHub, Code0 VS Code Extension
+
+## 4. Project Architecture
 
 ```text
 PulseWatch/
@@ -38,24 +46,33 @@ PulseWatch/
 │   ├── package.json
 │   └── vite.config.js
 │
+├── Screenshots/
+│   ├── Dashboard.jpeg
+│   ├── API Monitors.jpeg
+│   ├── Incidents.jpeg
+│   ├── Analyatics 1.jpeg
+│   └── Analyatics 2.jpeg
+│
 └── README.md
 ```
 
-## Installation and Setup
+## 5. Installation and Setup
 
 ### Prerequisites
+
 - Node.js
 - npm
 - MongoDB Atlas account
+- Git
 
-### 1. Clone the Repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/siddhi1111111/PulseWatch.git
 cd PulseWatch
 ```
 
-### 2. Backend Setup
+### Step 2: Backend Setup
 
 ```bash
 cd backend
@@ -75,7 +92,7 @@ Start the backend:
 npm run dev
 ```
 
-### 3. Frontend Setup
+### Step 3: Frontend Setup
 
 Open another terminal:
 
@@ -87,8 +104,9 @@ npm run dev
 
 Open the local URL displayed by Vite in your browser.
 
-## Testing
-The following workflows were manually checked during development:
+## 6. Testing
+
+The following workflows were manually tested during development:
 
 - Adding and deleting API monitors.
 - Checking successful API responses.
@@ -96,44 +114,74 @@ The following workflows were manually checked during development:
 - Creating incidents when monitoring checks fail.
 - Resolving incidents after API recovery.
 - Viewing dashboard analytics and monitoring history.
-## Application Screenshots
+- Checking MongoDB database connectivity.
+
+## 7. Application Screenshots
 
 ### Dashboard
+
 ![Dashboard](Screenshots/Dashboard.jpeg)
 
 ### API Monitors
+
 ![API Monitors](Screenshots/API%20Monitors.jpeg)
 
 ### Incidents
+
 ![Incidents](Screenshots/Incidents.jpeg)
 
 ### Analytics
+
 ![Analytics](Screenshots/Analyatics%201.jpeg)
+
 ![Analytics Details](Screenshots/Analyatics%202.jpeg)
 
-## Known Limitations
+## 8. Known Limitations
+
 - Uptime is calculated using successful checks divided by total checks.
 - Monitoring runs at a configured interval.
 - The application currently does not include user authentication.
-- Automated test coverage and production deployment are not included.
+- Automated test coverage is not included.
+- Production deployment is not included.
+- Additional security hardening is required before production use.
 
-## AI Development Experience – Code0
-Code0 VS Code Extension was used during development to assist with understanding and reviewing the project structure.
+## 9. AI Development Experience – Code0
 
-**Verified Code0 activity:**
-1. Project Structure Review – Used Code0 to review the project structure and identify five suggested improvements. The suggestions were reviewed during development.
+The Code0 VS Code Extension was used during development to assist with understanding and reviewing different parts of the PulseWatch application.
 
-Additional development and debugging activities were completed independently. Only verified Code0 activities are documented here.
+### Code0 Development Activities
 
-## Future Enhancements
+**1. Project Structure Review**
+
+Used Code0 to review the project structure and identify five suggested improvements. The suggestions were reviewed during development.
+
+**2. API Monitor Review**
+
+Used Code0 to review API monitor creation and deletion, input validation, error handling, and API responses. Monitor creation and deletion workflows were manually tested.
+
+**3. Backend Review**
+
+Used Code0 to review MongoDB database models, API routes, schema validation, and database operations. Database connectivity and monitoring operations were independently checked.
+
+**4. Frontend Review**
+
+Used Code0 to review React API integration, loading states, error handling, dashboard data display, and component structure. Dashboard and monitoring workflows were manually tested.
+
+Code0 was used as a development assistance and review tool. Its suggestions were considered alongside independent development and manual testing.
+
+## 10. Future Enhancements
+
 - User authentication and authorization.
 - Email notifications for incidents.
 - Advanced uptime reports.
 - Improved monitoring security.
 - Automated backend and frontend tests.
+- Cloud deployment.
 
-## GitHub Repository
-https://github.com/siddhi1111111/PulseWatch
+## 11. GitHub Repository
+
+[PulseWatch – GitHub Repository](https://github.com/siddhi1111111/PulseWatch)
 
 ---
-Developed as a MERN Stack Software Developer Internship Assessment Project.
+
+**Developed as a MERN Stack Software Developer Internship Assessment Project.**
